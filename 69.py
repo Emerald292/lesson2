@@ -1,5 +1,5 @@
 class Human:
-    def __init__(self, name, energy=120, money=30, knowledge=90):
+    def __init__(self, name, energy=120, money=60, knowledge=90):
         self.name = name
         self.energy = energy
         self.money = money
@@ -10,7 +10,7 @@ class Human:
 
     def study(self):
         if self.energy >= 20:
-            self.knowledge += 10
+            self.knowledge += 30
             self.energy -= 20
             print(self.name, "Повчився і отримав знання!")
         else:
